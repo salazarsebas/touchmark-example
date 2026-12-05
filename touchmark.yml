@@ -1,0 +1,15 @@
+# A minimal Touchmark setup: the default theme and one project.
+# Full reference: https://github.com/salazarsebas/touchmark/blob/main/docs/configuration.md
+profile:
+  name: Sebastián Salazar
+  role: Founder, Acachete Labs
+  thesis: I build open-source infrastructure for blockchain, ZK cryptography and AI.
+
+maintained: [salazarsebas/cougr]
+
+projects:
+  - repo: salazarsebas/cougr
+    name: Cougr
+    evidence: traction
+    packages: [{ registry: crates, name: cougr-core }]
+    stack: [Rust, Soroban]
