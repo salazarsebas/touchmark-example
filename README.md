@@ -26,7 +26,7 @@ Copy them into your `username/username` profile repository, edit `touchmark.yml`
 <div align="center">
 <a href="https://github.com/salazarsebas/cougr"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/touchmark-example/touchmark/touchmark/project-cougr-dark.svg">
-  <img alt="Cougr: 1k+ downloads in 90 days, 100+ contributors, 100+ forks, 70+ stars" src="https://raw.githubusercontent.com/salazarsebas/touchmark-example/touchmark/touchmark/project-cougr-light.svg" width="830">
+  <img alt="Cougr: 2k+ downloads in 90 days, 100+ contributors, 100+ forks, 70+ stars" src="https://raw.githubusercontent.com/salazarsebas/touchmark-example/touchmark/touchmark/project-cougr-light.svg" width="830">
 </picture></a>
 <p><sub>Sources: <a href="https://github.com/salazarsebas/cougr">GitHub</a> · <a href="https://crates.io/crates/cougr-core">crates.io</a></sub></p>
 </div>
