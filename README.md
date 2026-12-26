@@ -50,7 +50,7 @@ Copy them into your `username/username` profile repository, edit `touchmark.yml`
 <div align="center">
 <a href="https://github.com/salazarsebas"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salazarsebas/touchmark-example/touchmark/touchmark/contributions-dark.svg">
-  <img alt="8k+ contributions in the last year, with an animated snake eating the contribution graph" src="https://raw.githubusercontent.com/salazarsebas/touchmark-example/touchmark/touchmark/contributions-light.svg" width="830">
+  <img alt="9k+ contributions in the last year, with an animated snake eating the contribution graph" src="https://raw.githubusercontent.com/salazarsebas/touchmark-example/touchmark/touchmark/contributions-light.svg" width="830">
 </picture></a>
 <p><sub>Sources: <a href="https://github.com/salazarsebas">Contribution graph</a></sub></p>
 </div>
